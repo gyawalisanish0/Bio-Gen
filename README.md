@@ -1,3 +1,9 @@
+> **Status: Archived (2026-12-25)**
+>
+> Completed/paused EvoSim experiment (last updated June 2026). Kept public for reference; not actively maintained.
+
+---
+
 # EvoSim
 
 A biology-inspired evolution simulation. A population of organisms lives on a
